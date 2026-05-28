@@ -1,0 +1,297 @@
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[23:37:14] language = ""  (string)
+[23:37:14] 
+[23:37:14] Server Plugins
+[23:37:14] --------------
+[23:37:14]  Loading plugin: crashdetect
+[23:37:14]   CrashDetect plugin 4.19.4
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: sampvoice
+[23:37:14] [sv:dbg:network:init] : module initializing...
+[23:37:14] [dbg:raknet:init] : module initializing...
+[23:37:14] [dbg:raknet:init] : module initialized
+[23:37:14] [sv:dbg:network:init] : module initialized
+[23:37:14] [sv:dbg:main:Load] : creating 8 work threads...
+[23:37:14]  -------------------------------------------    
+[23:37:14]    ___                __   __    _              
+[23:37:14]   / __| __ _ _ __  _ _\ \ / /__ (_) __ ___    
+[23:37:14]   \__ \/ _` | '  \| '_ \   / _ \| |/ _/ -_)
+[23:37:14]   |___/\__,_|_|_|_| .__/\_/\___/|_|\__\___|
+[23:37:14]                   |_|                           
+[23:37:14]  -------------------------------------------    
+[23:37:14]            SampVoice by MOR loaded              
+[23:37:14]         Compiled By SAMPINDO Community          
+[23:37:14]  -------------------------------------------    
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: KeyListener
+[23:37:14] KeyListener v1.1.2 by MOR loaded
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: SKY
+[23:37:14] 
+[23:37:14]  ===============================
+[23:37:14]    
+[23:37:14]    < SKY - 2.3.0 >
+[23:37:14]    
+[23:37:14]    (c) 2008 - Present | YSF Maintainers
+[23:37:14]    (c) 2015 | Oscar "Slice" Broman
+[23:37:14]    
+[23:37:14]    Server Version: 0.3.7 R2
+[23:37:14]    Operating System: Windows
+[23:37:14]    Built on: Jan 21 2025 at 03:38:30
+[23:37:14]    
+[23:37:14]  ===============================
+[23:37:14] 
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: mysql
+[23:37:14]  >> plugin.mysql: R41-4 successfully loaded.
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: streamer
+[23:37:14] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: sscanf
+[23:37:14] 
+[23:37:14]  ===============================
+[23:37:14] 
+[23:37:14]       sscanf plugin loaded.     
+[23:37:14] 
+[23:37:14]          Version: 2.13.8
+[23:37:14] 
+[23:37:14]    (c) 2022 Alex "Y_Less" Cole  
+[23:37:14] 
+[23:37:14]  ===============================
+[23:37:14] 
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: samp_bcrypt
+[23:37:14] [SampBcrypt] [info]: Version: 0.3.4
+[23:37:14]   Loaded.
+[23:37:14]  Loading plugin: textdraw-streamer
+[23:37:14] 
+[23:37:14]  ===============================
+[23:37:14]                                 
+[23:37:14]     Textdraw Streamer Yuklendi  
+[23:37:14]                                 
+[23:37:14]           Surum: v1.6.2            
+[23:37:14]                                 
+[23:37:14]     Developer: Burak (NexoR)    
+[23:37:14]                                 
+[23:37:14]  ===============================
+[23:37:14] 
+[23:37:14]   Loaded.
+[23:37:14]  Loaded 9 plugins.
+
+[23:37:14] 
+[23:37:14] Filterscripts
+[23:37:14] ---------------
+[23:37:14]   Loading filterscript 'hotkeys.amx'...
+[23:37:14] [sv:dbg:main:AmxLoad] : net game pointer (value:00F19FE8) received
+[23:37:14] [sv:dbg:network:bind] : voice server running on port 12148
+[23:37:14] -------------------- [Devine Hotkeys System] --------------------
+===>> Berhasil dimuat dengan baik!
+===>> by: Murozxz (alfairuz)
+===>> dipersembahkan untuk Devine
+-------------------------------------------------------------------
+[23:37:14]   Loading filterscript 'testvoice.amx'...
+[23:37:14] -------------------- [Devine Voice Chat System] --------------------
+===>> Berhasil dimuat dengan baik!
+===>> by: Murozxz (alfairuz)
+===>> dipersembahkan untuk Devine
+-------------------------------------------------------------------
+[23:37:14]   Loading filterscript 'mapping.amx'...
+[23:37:14]  
+[23:37:14]  
+[23:37:14]          ==============================================================
+[23:37:14]          |                                                            |
+[23:37:14]          |                                                            |
+[23:37:14]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[23:37:14]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[23:37:14]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[23:37:14]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[23:37:14]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[23:37:14]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[23:37:14]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[23:37:14]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[23:37:14]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[23:37:14]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[23:37:14]          |           Y:::::Y                    S:::::S   I::::I      |
+[23:37:14]          |           Y:::::Y                    S:::::S   I::::I      |
+[23:37:14]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[23:37:14]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[23:37:14]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[23:37:14]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[23:37:14]          |                                                            |
+[23:37:14]          |                                                            |
+[23:37:14]          |                      (c) 2021 MPL v1.1                     |
+[23:37:14]          |            Alex "Y_Less" Cole and contributors.            |
+[23:37:14]          |                                                            |
+[23:37:14]          |                                                            |
+[23:37:14]          ==============================================================
+[23:37:14]  
+[23:37:14]  
+[23:37:14]  ========================================== 
+[23:37:14]  |                                        | 
+[23:37:14]  |   Generating code, this may take a     | 
+[23:37:14]  |  little bit of time.  Note that this   | 
+[23:37:14]  |  code generation works best with the   | 
+[23:37:14]  |     JIT plugin, which you are not      | 
+[23:37:14]  |     currently using.  Get it here:     | 
+[23:37:14]  |                                        | 
+[23:37:14]  |       https://git.io/jit-plugin        | 
+[23:37:14]  |                                        | 
+[23:37:14]  |             Please wait...             | 
+[23:37:14]  |                                        | 
+[23:37:14]  |             Done in 0ms!               | 
+[23:37:14]  |                                        | 
+[23:37:14]  ========================================== 
+[23:37:14]  |                                        | 
+[23:37:14]  | Server:      0.3.7-R2 (W)              | 
+[23:37:14]  | Started:     25 May 2026 - 23:37:14    | 
+[23:37:14]  |                                        | 
+[23:37:14]  | Compiler:    3.10.08 (Windows)         | 
+[23:37:14]  | Includes:    0.3DL                     | 
+[23:37:14]  | Codepage:    <none>                    | 
+[23:37:14]  | Built:       17 May 2026 - 15:21:25    | 
+[23:37:14]  |                                        | 
+[23:37:14]  | YSI:         v05.10.0006               | 
+[23:37:14]  | Master:      -1                        | 
+[23:37:14]  |                                        | 
+[23:37:14]  | JIT:         <none>                    | 
+[23:37:14]  | Crashdetect: <warning>                 | 
+[23:37:14]  |                                        | 
+[23:37:14]  |   Crashdetect has been found, but may  | 
+[23:37:14]  |   need updating.  Get the unofficial   | 
+[23:37:14]  |           fixed release from:          | 
+[23:37:14]  |                                        | 
+[23:37:14]  |           github.com/Y-Less/           | 
+[23:37:14]  |        samp-plugin-crashdetect/        | 
+[23:37:14]  |                                        | 
+[23:37:14]  |                                        | 
+[23:37:14]  ========================================== 
+[23:37:14]  
+[23:37:14]  
+[23:37:15]   Loaded 3 filterscripts.
+
+[23:37:15]  
+[23:37:15]  
+[23:37:15]          ==============================================================
+[23:37:15]          |                                                            |
+[23:37:15]          |                                                            |
+[23:37:15]          |    YYYYYYY       YYYYYYY    SSSSSSSSSSSSSSS  IIIIIIIIII    |
+[23:37:15]          |    Y:::::Y       Y:::::Y  SS:::::::::::::::S I::::::::I    |
+[23:37:15]          |    Y:::::Y       Y:::::Y S:::::SSSSSS::::::S I::::::::I    |
+[23:37:15]          |    Y::::::Y     Y::::::Y S:::::S     SSSSSSS II::::::II    |
+[23:37:15]          |    YYY:::::Y   Y:::::YYY S:::::S               I::::I      |
+[23:37:15]          |       Y:::::Y Y:::::Y    S:::::S               I::::I      |
+[23:37:15]          |        Y:::::Y:::::Y      S::::SSSS            I::::I      |
+[23:37:15]          |         Y:::::::::Y        SS::::::SSSSS       I::::I      |
+[23:37:15]          |          Y:::::::Y           SSS::::::::SS     I::::I      |
+[23:37:15]          |           Y:::::Y               SSSSSS::::S    I::::I      |
+[23:37:15]          |           Y:::::Y                    S:::::S   I::::I      |
+[23:37:15]          |           Y:::::Y                    S:::::S   I::::I      |
+[23:37:15]          |           Y:::::Y        SSSSSSS     S:::::S II::::::II    |
+[23:37:15]          |        YYYY:::::YYYY     S::::::SSSSSS:::::S I::::::::I    |
+[23:37:15]          |        Y:::::::::::Y     S:::::::::::::::SS  I::::::::I    |
+[23:37:15]          |        YYYYYYYYYYYYY      SSSSSSSSSSSSSSS    IIIIIIIIII    |
+[23:37:15]          |                                                            |
+[23:37:15]          |                                                            |
+[23:37:15]          |                      (c) 2021 MPL v1.1                     |
+[23:37:15]          |            Alex "Y_Less" Cole and contributors.            |
+[23:37:15]          |                                                            |
+[23:37:15]          |                                                            |
+[23:37:15]          ==============================================================
+[23:37:15]  
+[23:37:15]  
+[23:37:15]  ========================================== 
+[23:37:15]  |                                        | 
+[23:37:15]  |   Generating code, this may take a     | 
+[23:37:15]  |  little bit of time.  Note that this   | 
+[23:37:15]  |  code generation works best with the   | 
+[23:37:15]  |     JIT plugin, which you are not      | 
+[23:37:15]  |     currently using.  Get it here:     | 
+[23:37:15]  |                                        | 
+[23:37:15]  |       https://git.io/jit-plugin        | 
+[23:37:15]  |                                        | 
+[23:37:15]  |             Please wait...             | 
+[23:37:15]  |                                        | 
+[23:37:15]  |             Done in 679ms!             | 
+[23:37:15]  |                                        | 
+[23:37:15]  ========================================== 
+[23:37:15]   Filterscript '../scriptfiles/callbackfix.amx' loaded.
+[23:37:15] *** YSI Info: Script ID: 1
+[23:37:15]  |                                        | 
+[23:37:15]  | Server:      0.3.7-R2 (W)              | 
+[23:37:15]  | Started:     25 May 2026 - 23:37:15    | 
+[23:37:15]  |                                        | 
+[23:37:15]  | Compiler:    3.10.08 (Windows)         | 
+[23:37:15]  | Includes:    0.3DL                     | 
+[23:37:15]  | Codepage:    <none>                    | 
+[23:37:15]  | Built:       17 May 2026 - 23:30:04    | 
+[23:37:15]  |                                        | 
+[23:37:15]  | YSI:         v05.10.0006               | 
+[23:37:15]  | Master:      1                         | 
+[23:37:15]  |                                        | 
+[23:37:15]  | JIT:         <none>                    | 
+[23:37:15]  | Crashdetect: <warning>                 | 
+[23:37:15]  |                                        | 
+[23:37:15]  |   Crashdetect has been found, but may  | 
+[23:37:15]  |   need updating.  Get the unofficial   | 
+[23:37:15]  |           fixed release from:          | 
+[23:37:15]  |                                        | 
+[23:37:15]  |           github.com/Y-Less/           | 
+[23:37:15]  |        samp-plugin-crashdetect/        | 
+[23:37:15]  |                                        | 
+[23:37:15]  |                                        | 
+[23:37:15]  ========================================== 
+[23:37:15]  
+[23:37:15]  
+[23:37:15] [ADM] Info: Load EVF v3.3.3 for SA:MP 0.3 DL by Abyss Morgan
+[23:37:15] [MySQL] Koneksi ke database berhasil!
+[23:37:15] |----------------------------------|
+[23:37:15] | Devine City | GmByMurozxz |
+[23:37:15] |----------------------------------|
+[23:37:15] Number of vehicle models: 4
+[23:37:16] [Dynamic Doors] Jumlah total Doors yang dimuat: 42.
+[23:37:16] [Dynamic Garbages] Jumlah total Garbages Bin yang dimuat: 491.
+[23:37:16] [Dynamic Shops] Jumlah total Shops yang dimuat: 43.
+[23:37:16] [Dynamic Fivem Labels] The total number of Fivem Labels loaded: 1.
+[23:37:16] [Dynamic Public Garages] Jumlah total Public Garages yang dimuat: 31.
+[23:37:16] [Dynamic Rentals] Total number of loaded Rentals: 6.
+[23:37:16] [Dynamic Actors] Jumlah total Actors yang dimuat: 100.
+[23:37:16] [Dynamic ATM] Jumlah total ATM yang dimuat: 54.
+[23:37:16] [Dynamic Bank Point] Jumlah total bank point yang dimuat: 8.
+[23:37:16] [Dynamic Vending] Total dynamic vending loaded: 48.
+[23:37:16] [Dynamic Robberies] Jumlah total Robberies yang dimuat: 20.
+[23:37:16] [Dynamic Rusun] Total number of rusun loaded: 72.
+[23:37:16] [Dynamic Gudang] Total number of gudang loaded: 3.
+[23:37:16] [Dynamic Basement] Jumlah total basement yang dimuat: 1.
+[23:37:16] [Dynamic Buttons] Jumlah total buttons yang dimuat: 22.
+[23:37:16] [Dynamic Kanabis] Jumlah total Kanabis yang dimuat: 23.
+[23:37:16] [Dynamic Deers] Jumlah total Deers yang dimuat: 100.
+[23:37:16] [Dynamic Families] Jumlah total Family yang dimuat: 2.
+[23:37:16] [Dynamic Locker] Jumlah total Locker yang dimuat: 11.
+[23:37:16] [Dynamic Fact Craft] Jumlah total Fact Craft yang dimuat: 1.
+[23:37:16] [Dynamic Armoury] Jumlah total Armoury yang dimuat: 3.
+[23:37:16] [Dynamic Faction Vault] Jumlah total Faction Vault yang dimuat: 11.
+[23:37:16] [Dynamic Faction Garage] Jumlah total Faction Garage yang dimuat: 11.
+[23:37:16] [Dynamic Roadsigns] Total dynamic road sign loaded: 747.
+[23:37:16] [Dynamic Speed Cam] Total dynamic speed cam loaded: 127.
+[23:37:16] [Dynamic Blackjack] Jumlah total Blackjack Table yang dimuat: 18.
+[23:37:16] [Stuffs] Server Stuff berhasil dimuat...
+[23:37:16] [Farm Plants] Jumlah total farm plants yang dimuat: 1.
+[23:37:21]  -------------------------------------------
+[23:37:21]            SampVoice unloading...           
+[23:37:21]  -------------------------------------------
+[23:37:21] [dbg:raknet:free] : module releasing...
+[23:37:21] [dbg:raknet:free] : module released
+[23:37:21] [sv:dbg:network:free] : module releasing...
+[23:37:21] [sv:dbg:network:free] : module released
